@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y Productos de Proveedor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
+    <style>
+        .image-container {
+            display: flex;
+            overflow: hidden;
+            border: 1px solid #ccc; /* Borde del cuadro */
+            border-radius: 0.5rem; /* Bordes redondeados */
+            padding: 10px; /* Espacio interno */
+            background-color: white; /* Fondo blanco */
+        }
+        .image-container img {
+            width: 200px; /* Ancho de las imágenes */
+            height: 150px; /* Altura de las imágenes */
+            object-fit: cover; /* Mantiene la proporción de la imagen */
+            border-radius: 0.5rem;
+            transition: transform 0.5s ease; /* Animación al pasar el mouse */
+        }
+        .image-container img:hover {
+            transform: scale(1.05); /* Escala de la imagen al pasar el mouse */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto p-4">
+        <header class="mb-8">
+            <h1 class="text-3xl font-bold mb-2">Información de la Empresa</h1>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p><strong>Nombre:</strong> Global Comex S.A</p>
+                <p><strong>Contacto:</strong> GLOBALCOMEX@gmail.com</p>
+                <p><strong>Teléfono:</strong> +1 2589475480</p>
+            </div>
+        </header>
+
+        <!-- Información del Proveedor -->
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold mb-2">Información del Proveedor</h2>
+            <div class="bg-white shadow-md rounded-lg p-4">
+                <p>Global Comex s.a es su socio de confianza en materiales de construcción, con más de 15 años de experiencia liderando el sector. Ofrecemos una cuidada selección de productos de alta calidad, desde cemento y ladrillos hasta varillas de acero y materiales de acabados, diseñados para satisfacer las demandas más exigentes de la industria.</p>
+                <p>Nuestro equipo de expertos está dedicado a proporcionar asesoría técnica personalizada, asegurando que cada cliente encuentre la solución perfecta para sus proyectos. En Del Rosario S.A., entendemos la importancia de cumplir con los plazos, por lo que garantizamos la disponibilidad de nuestros materiales cuando más los necesita.</p>
+                <p>Comprometidos con la sostenibilidad, no solo nos enfocamos en la excelencia de nuestros productos, sino también en prácticas responsables que contribuyan al cuidado del medio ambiente. En cada proyecto, grande o pequeño, estamos aquí para transformar su visión en realidad, ofreciendo materiales que no solo construyen estructuras, sino también un futuro más sólido.</p>
+            </div>
+        </section>
+
+        <!-- Sección de Imágenes -->
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold mb-2">Galería de Productos</h2>
+            <div class="image-container">
+                <img src="paletas.jpg" alt="Producto 1">
+                <img src="imagen 1.jpeg" alt="Producto 2">
+                <img src="paletas.jpg" alt="Producto 3">
+            </div>
+        </section>
+
+        <!-- Botones de Contacto -->
+        <div class="mb-8">
+            <h2 class="text-xl font-semibold mb-2">Contacto</h2>
+            <div class="flex space-x-4">
+                <button class="bg-blue-500 text-white px-4 py-2 rounded">Contactar al Proveedor</button>
+                <button class="bg-gray-500 text-white px-4 py-2 rounded">Solicitar Información</button>
+            </div>
+        </div>
+
+        <!-- Calificación -->
+        <section>
+            <h2 class="text-xl font-semibold mb-2">Calificación del Proveedor</h2>
+            <div class="flex space-x-1">
+                <span class="text-yellow-500">&#9733;</span>
+                <span class="text-yellow-500">&#9733;</span>
+                <span class="text-yellow-500">&#9733;</span>
+                <span class="text-gray-400">&#9733;</span>
+                <span class="text-gray-400">&#9733;</span>
+                <p class="ml-2 text-sm text-gray-600">(3 de 5 estrellas)</p>
+            </div>
+        </section>
+
+        <footer class="mt-8 text-center text-gray-500">
+            <p>© 2024 Empresa Del Rosario S.A. Derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>

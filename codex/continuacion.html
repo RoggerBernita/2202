@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y Productos de Proveedor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
+</head>
+<body>
+    <div class="container mx-auto p-4">
+        <header class="mb-8">
+            <h1 class="text-3xl font-bold mb-2">Servicios y Productos de Proveedor</h1>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <h2 class="text-xl font-semibold mb-2">Información de la Empresa</h2>
+                <p><strong>Nombre:</strong> GLOBAL COMEX</p>
+                <p><strong>Contacto:</strong> GLOBALCOMEX@gmail.com</p>
+                <p><strong>Teléfono:</strong> +1 234 567 8900</p>
+            </div>
+        </header>
+
+        <!-- Tabs -->
+        <div class="mb-8">
+            <div class="grid grid-cols-2 mb-4">
+                <button id="tab-servicios" class="p-2 bg-gray-200 rounded">Servicios</button>
+                <button id="tab-productos" class="p-2 bg-gray-200 rounded">Productos</button>
+            </div>
+
+            <!-- Tab Content for Servicios -->
+            <div id="content-servicios" class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Materiales de Construccion</h3>
+                    <p class="text-sm text-gray-500">la mejor calidad en productos </p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="link.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Instalación</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de instalación</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-instalacion.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Mantenimiento</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de mantenimiento</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-mantenimiento.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Capacitación</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de capacitación</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="link.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Asesoría Legal</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de asesoría legal</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-asesoria-legal.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Diseño Gráfico</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de diseño gráfico</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-diseno-grafico.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Desarrollo Web</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de desarrollo web</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-desarrollo-web.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <h3 class="text-lg font-semibold">Marketing Digital</h3>
+                    <p class="text-sm text-gray-500">Descripción breve del servicio de marketing digital</p>
+                    <p>Detalles adicionales sobre el servicio...</p>
+                    <a href="cotizacion-marketing-digital.html" class="mt-2 bg-blue-500 text-white px-4 py-2 rounded block text-center">Solicitar Cotización</a>
+                </div>
+            </div>
+
+            <!-- Tab Content for Productos -->
+            <div id="content-productos" class="hidden grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <img src="paletas.jpg" alt="Producto A" class="w-full h-40 object-cover rounded">
+                    <h3 class="text-lg font-semibold">Diseños web</h3>
+                    <span class="inline-block bg-gray-200 text-gray-600 px-2 py-1 rounded">$99.99</span>
+                    <p class="mt-2">diseños graficos para tu pagina web...</p>
+                    <button class="mt-2 bg-blue-500 text-white px-4 py-2 rounded">Añadir al Carrito</button>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <img src="descarga.jpeg" alt="Producto B" class="w-full h-40 object-cover rounded">
+                    <h3 class="text-lg font-semibold">Contabilidad y Auditoria</h3>
+                    <span class="inline-block bg-gray-200 text-gray-600 px-2 py-1 rounded">$95.99</span>
+                    <p class="mt-2">Servicios contables</p>
+                    <button class="mt-2 bg-blue-500 text-white px-4 py-2 rounded">Añadir al Carrito</button>
+                </div>
+                <div class="bg-white shadow-md rounded-lg p-4">
+                    <img src="descarga (1).jpeg" alt="Producto C" class="w-full h-40 object-cover rounded">
+                    <h3 class="text-lg font-semibold">Contrucciones</h3>
+                    <span class="inline-block bg-gray-200 text-gray-600 px-2 py-1 rounded">$100.99</span>
+                    <p class="mt-2">Materiales de contruccion</p>
+                    <button class="mt-2 bg-blue-500 text-white px-4 py-2 rounded">Añadir al Carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-8 text-center text-gray-500">
+            <p>© 2024 Empresa Global Comex S.A. Derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script>
+        // JavaScript para cambiar entre pestañas
+        const tabServicios = document.getElementById('tab-servicios');
+        const tabProductos = document.getElementById('tab-productos');
+        const contentServicios = document.getElementById('content-servicios');
+        const contentProductos = document.getElementById('content-productos');
+
+        tabServicios.addEventListener('click', () => {
+            contentServicios.classList.remove('hidden');
+            contentProductos.classList.add('hidden');
+        });
+
+        tabProductos.addEventListener('click', () => {
+            contentServicios.classList.add('hidden');
+            contentProductos.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>

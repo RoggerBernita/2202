@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro Genial - Página de Ventas</title>
+    <style>
+        @keyframes expandGlowRealistic {
+            0% {
+                transform: scale(0.5);
+                opacity: 0.7;
+                filter: blur(15px);
+            }
+            50% {
+                transform: scale(2);
+                opacity: 0.5;
+                filter: blur(30px);
+            }
+            100% {
+                transform: scale(4);
+                opacity: 0;
+                filter: blur(60px);
+            }
+        }
+
+        @keyframes fadeInText {
+            0% {
+                opacity: 0;
+                filter: blur(10px);
+            }
+            100% {
+                opacity: 1;
+                filter: blur(0);
+            }
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+            background-color: #000;
+        }
+
+        .intro {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000;
+            z-index: 1000;
+        }
+
+        .glow-effect {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0));
+            border-radius: 50%;
+            animation: expandGlowRealistic 3s ease-out forwards;
+            z-index: -1;
+        }
+
+        .intro-content {
+            text-align: center;
+            color: #C0C0C0;
+        }
+
+        .intro h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: fadeInText 3s ease-out 1s forwards;
+        }
+
+        .intro p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeInText 3s ease-out 1.5s forwards;
+        }
+
+        .intro-btn {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            background-color: #C0C0C0;
+            color: #000;
+            border: 2px solid #FFD700;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0;
+            animation: fadeInText 3s ease-out 2s forwards;
+            text-decoration: none; /* Elimina el subrayado */
+        }
+
+        .intro-btn:hover {
+            background-color: #FFD700;
+            color: #FFF;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+        }
+
+        .main-content {
+            display: none;
+            padding: 2rem;
+            background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+            color: #C0C0C0;
+            min-height: 100vh;
+        }
+
+        .product {
+            background-color: rgba(192, 192, 192, 0.1);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product h2 {
+            color: #FFF;
+        }
+
+        .buy-btn {
+            background-color: #C0C0C0;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .buy-btn:hover {
+            background-color: #FFF;
+        }
+    </style>
+</head>
+<body>
+    <div class="intro">
+        <div class="glow-effect"></div>
+        <div class="intro-content">
+            <h1>Bienvenido a GLOBAL COMEX</h1>
+            <p>El único lugar donde encontrarás lo que buscas</p>
+            <!-- El botón de "Explorar Ahora" -->
+            <a href="pagina principal.html" class="intro-btn" onclick="endIntro()">Explorar Ahora</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <!-- Aquí va el contenido principal de la página -->
+    </div>
+
+    <script>
+        function endIntro() {
+            document.querySelector('.intro').style.animation = 'fadeOut 1s forwards';
+            setTimeout(() => {
+                document.querySelector('.intro').style.display = 'none';
+                document.querySelector('.main-content').style.display = 'block';
+                animateProducts();
+            }, 1000);
+        }
+
+        function animateProducts() {
+            const products = document.querySelectorAll('.product');
+            products.forEach((product, index) => {
+                product.style.animation = slideIn 0.5s ease-out ${index * 0.2}s forwards;
+                product.style.opacity = '0';
+            });
+        }
+
+        setTimeout(endIntro, 5000);
+    </script>
+</body>
+</html>
